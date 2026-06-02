@@ -4,6 +4,8 @@ Mind Harbor is a local-first second brain for notes, tasks, and linked ideas.
 
 It starts as a rich single-page workspace that feels useful on day one instead of opening as a blank shell. The app ships with sample content, lets you capture and edit notes, and stores workspace data in the browser with `localStorage`.
 
+![Mind Harbor workspace screenshot](docs/screenshots/mind-harbor-desktop.png)
+
 The Chinese version lives in [README-zh.md](./README-zh.md).
 
 ## What it includes

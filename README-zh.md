@@ -4,6 +4,8 @@ Mind Harbor 是一个本地优先的个人第二大脑，用来管理笔记、�
 
 它从第一版开始就尽量像一个可用的工作台，而不是空白 demo。应用内置示例内容，支持创建和编辑笔记，并用浏览器 `localStorage` 保存工作区数据。
 
+![Mind Harbor 工作区截图](docs/screenshots/mind-harbor-desktop.png)
+
 英文版请见 [README.md](./README.md)。
 
 ## 当前包含
