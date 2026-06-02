@@ -1,0 +1,16 @@
+{
+  "name": "mind-harbor",
+  "version": "0.1.0",
+  "description": "A local-first second brain for notes, tasks, and linked ideas",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.3",
+    "vite": "^8.0.10"
+  }
+}
