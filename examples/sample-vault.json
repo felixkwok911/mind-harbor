@@ -1,0 +1,16 @@
+{
+  "notes": [
+    {
+      "title": "Morning capture dock",
+      "kind": "inbox",
+      "tags": ["inbox", "flow"],
+      "body": "Catch the messy idea first.\n\n- [ ] Promote one idea\n- [ ] Archive one stale note"
+    },
+    {
+      "title": "Project: reading pipeline",
+      "kind": "project",
+      "tags": ["project", "local-first"],
+      "body": "The app should feel like a real working space.\n\nLinks: [[Morning capture dock]], [[Weekly review ritual]]"
+    }
+  ]
+}
